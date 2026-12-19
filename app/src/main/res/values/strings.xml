@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Resolva</string>
+    <string name="title_activity_admin_dashboard">AdminDashboard</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_login_page">LoginPage</string>
+    <string name="title_activity_register_screen">RegisterScreen</string>
+    <string name="title_activity_app_navigation">AppNavigation</string>
+</resources>
