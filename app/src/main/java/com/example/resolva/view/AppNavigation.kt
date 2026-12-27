@@ -9,9 +9,13 @@ import androidx.navigation.compose.rememberNavController
 fun AppNavigation() {
     val nav = rememberNavController()
 
-    fun logout() = nav.navigate("landing") { popUpTo(0) }
+    fun logout() {
+        nav.navigate("landing") { popUpTo(0) }
+    }
 
     NavHost(navController = nav, startDestination = "landing") {
+
+        // Public pages
         composable("landing") {
             HomeScreen(
                 onLogin = { nav.navigate("login") },
@@ -33,5 +37,47 @@ fun AppNavigation() {
             )
         }
 
-}
+        // Hosteller pages
+        composable("home") {
+            HostellerDashboardScreen(
+                onReport = { nav.navigate("report") },
+                onMyComplaints = { nav.navigate("myComplaints") },
+                onProfile = { nav.navigate("profile") },
+                onLogout = { logout() }
+            )
+        }
+        composable("report") {
+            ReportProblemScreen(
+                onSubmit = { nav.popBackStack() },
+                onBack = { nav.popBackStack() }
+            )
+        }
+        composable("myComplaints") {
+            MyComplaintsScreen(
+                onBack = { nav.popBackStack() },
+                onReport = { nav.navigate("report") }
+            )
+        }
+        composable("profile") {
+            ProfileScreen(
+                onDashboard = { nav.popBackStack("home", false) },
+                onMyComplaints = { nav.navigate("myComplaints") },
+                onLogout = { logout() }
+            )
+        }
+
+        // Admin pages
+        composable("admin") {
+            AdminDashboardScreen(
+                onAllComplaints = { nav.navigate("adminComplaints") },
+                onLogout = { logout() }
+            )
+        }
+        composable("adminComplaints") {
+            AdminComplaintsScreen(
+                onBack = { nav.popBackStack() },
+                onLogout = { logout() }
+            )
+        }
+    }
 }

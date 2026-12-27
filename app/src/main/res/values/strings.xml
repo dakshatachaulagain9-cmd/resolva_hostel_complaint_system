@@ -5,4 +5,10 @@
     <string name="title_activity_login_page">LoginPage</string>
     <string name="title_activity_register_screen">RegisterScreen</string>
     <string name="title_activity_app_navigation">AppNavigation</string>
+    <string name="title_activity_hosteller_dashboard_screen">HostellerDashboardScreen</string>
+    <string name="title_activity_my_complaint_screen">MyComplaintScreen</string>
+    <string name="title_activity_profile_screen">ProfileScreen</string>
+    <string name="title_activity_admin_dashboard_screen">AdminDashboardScreen</string>
+    <string name="title_activity_allcomplaints_screen">AllcomplaintsScreen</string>
+    <string name="title_activity_report_problem_screen">ReportProblemScreen</string>
 </resources>
