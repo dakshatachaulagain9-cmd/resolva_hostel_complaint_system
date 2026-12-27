@@ -53,6 +53,42 @@
             android:label="@string/title_activity_app_navigation"
             android:theme="@style/Theme.Resolva"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".view.HostellerDashboardScreen"
+            android:exported="false"
+            android:label="@string/title_activity_hosteller_dashboard_screen"
+            android:theme="@style/Theme.Resolva"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".view.MyComplaintScreen"
+            android:exported="false"
+            android:label="@string/title_activity_my_complaint_screen"
+            android:theme="@style/Theme.Resolva"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".view.ProfileScreen"
+            android:exported="false"
+            android:label="@string/title_activity_profile_screen"
+            android:theme="@style/Theme.Resolva"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".view.AdminDashboardScreen"
+            android:exported="false"
+            android:label="@string/title_activity_admin_dashboard_screen"
+            android:theme="@style/Theme.Resolva"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".view.AllcomplaintsScreen"
+            android:exported="false"
+            android:label="@string/title_activity_allcomplaints_screen"
+            android:theme="@style/Theme.Resolva"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".view.ReportProblemScreen"
+            android:exported="false"
+            android:label="@string/title_activity_report_problem_screen"
+            android:theme="@style/Theme.Resolva"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>
